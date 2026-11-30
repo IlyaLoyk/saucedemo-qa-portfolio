@@ -76,4 +76,4 @@ saucedemo-qa-portfolio/
 
 ## Author
 
-[Your name] · [LinkedIn link] · [Email]
+Loyk Ilya · [LinkedIn link] · loykilyaw@gmail.com
